@@ -46,3 +46,36 @@ python3 -m unittest -v
 - All ring settings are fixed at A.
 - Only rotors I, II, III and reflector B are used.
 - The plugboard supports up to 10 pairs.
+
+## Phase 2
+
+I used my Enigma simulator from Phase 1 to find possible
+rotor settings and plugboard connections.
+
+For Intercept A, I searched through all starting positions.
+For Intercept B, I used a crib menu to rule out guesses
+that caused contradictions.
+
+### How to run
+
+```bash
+python3 bombe_starter_simplified.py
+```
+
+### Testing
+
+```bash
+python3 -m doctest -v bombe_starter_simplified.py
+python3 -m unittest -v
+```
+
+I added 3 more tests in test_bombe_student.py for an invalid crib,
+a contradiction and a case with multiple matching keys.
+
+### Limitations
+
+- The ring settings are fixed at A.
+- Intercept B only checks the given starting positions.
+- A partial stop does not guarantee a complete key.
+
+The results and timing are in [Phase 2 Report](phase2_report.md).
